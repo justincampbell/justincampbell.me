@@ -5,6 +5,9 @@
     {{ $css := resources.Get "css/all.css" | fingerprint "md5" }}
     <link rel="stylesheet" href="{{ $css.RelPermalink }}">
     <meta name="viewport" content="width=device-width">
+    {{- with .Params.robots }}
+    <meta name="robots" content="{{ . }}">
+    {{- end }}
     <meta name="build-time" content="{{ now.UTC.Format "2006-01-02T15:04:05Z" }}">
   </head>
   <body>
