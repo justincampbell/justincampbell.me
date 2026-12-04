@@ -10,4 +10,4 @@ build:
 
 # Huntress
 
-This page is for my coworkers at Huntress. More is coming soon.
+I miss you all! Please keep in touch.
